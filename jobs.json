@@ -1914,8 +1914,31 @@
       "positionUrl": "/careers/job/1970393557075113",
       "discovered_at": "2026-11-25T23:45:38+00:00",
       "level": "IC3"
+    },
+    {
+      "id": 1970393557078228,
+      "displayJobId": "200068432",
+      "name": "UX Engineer: Intern Opportunities for University Students",
+      "locations": [
+        "United States, Washington, Redmond"
+      ],
+      "standardizedLocations": [
+        "Redmond, WA, US"
+      ],
+      "postedTs": 1796112000,
+      "solrScore": null,
+      "stars": 0,
+      "department": "UX Engineering",
+      "creationTs": 1795349524,
+      "isHot": 0,
+      "workLocationOption": "onsite",
+      "locationFlexibility": null,
+      "atsJobId": "200068432",
+      "positionUrl": "/careers/job/1970393557078228",
+      "discovered_at": "2026-12-01T17:18:10+00:00",
+      "level": "Intern"
     }
   ],
-  "last_updated": "2026-11-25T23:45:38+00:00",
-  "total_jobs": 79
+  "last_updated": "2026-12-01T17:18:10+00:00",
+  "total_jobs": 80
 }

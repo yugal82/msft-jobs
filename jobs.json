@@ -1937,8 +1937,31 @@
       "positionUrl": "/careers/job/1970393557078228",
       "discovered_at": "2026-12-01T17:18:10+00:00",
       "level": "Intern"
+    },
+    {
+      "id": 1970393557078477,
+      "displayJobId": "200068481",
+      "name": "Critical Environment Technician",
+      "locations": [
+        "United States, Wisconsin, Mount Pleasant"
+      ],
+      "standardizedLocations": [
+        "Mt Pleasant, WI, US"
+      ],
+      "postedTs": 1796148087,
+      "solrScore": null,
+      "stars": 0,
+      "department": "Critical Environment Ops",
+      "creationTs": 1795455876,
+      "isHot": 0,
+      "workLocationOption": "onsite",
+      "locationFlexibility": null,
+      "atsJobId": "200068481",
+      "positionUrl": "/careers/job/1970393557078477",
+      "discovered_at": "2026-12-02T21:27:15+00:00",
+      "level": "ATR-B/ATR-C"
     }
   ],
-  "last_updated": "2026-12-01T17:18:10+00:00",
-  "total_jobs": 80
+  "last_updated": "2026-12-02T21:27:15+00:00",
+  "total_jobs": 81
 }

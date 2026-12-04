@@ -1960,8 +1960,31 @@
       "positionUrl": "/careers/job/1970393557078477",
       "discovered_at": "2026-12-02T21:27:15+00:00",
       "level": "ATR-B/ATR-C"
+    },
+    {
+      "id": 1970393557113844,
+      "displayJobId": "200069641",
+      "name": "Software Engineer- CTJ - POLY",
+      "locations": [
+        "United States, Maryland, Annapolis Junction"
+      ],
+      "standardizedLocations": [
+        "MD,US"
+      ],
+      "postedTs": 1796412558,
+      "solrScore": null,
+      "stars": 0,
+      "department": "Software Engineering",
+      "creationTs": 1796235545,
+      "isHot": 0,
+      "workLocationOption": "onsite",
+      "locationFlexibility": null,
+      "atsJobId": "200069641",
+      "positionUrl": "/careers/job/1970393557113844",
+      "discovered_at": "2026-12-04T22:42:49+00:00",
+      "level": "IC2"
     }
   ],
-  "last_updated": "2026-12-02T21:27:15+00:00",
-  "total_jobs": 81
+  "last_updated": "2026-12-04T22:42:50+00:00",
+  "total_jobs": 82
 }

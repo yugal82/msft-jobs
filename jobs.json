@@ -2006,8 +2006,31 @@
       "positionUrl": "/careers/job/1970393557045558",
       "discovered_at": "2026-12-09T01:26:02+00:00",
       "level": "IC2"
+    },
+    {
+      "id": 1970393557115217,
+      "displayJobId": "200070019",
+      "name": "Site Reliability Engineer",
+      "locations": [
+        "United States, Washington, Redmond"
+      ],
+      "standardizedLocations": [
+        "Redmond, WA, US"
+      ],
+      "postedTs": 1796851000,
+      "solrScore": null,
+      "stars": 0,
+      "department": "Site Reliability Engineering",
+      "creationTs": 1796413389,
+      "isHot": 0,
+      "workLocationOption": "onsite",
+      "locationFlexibility": null,
+      "atsJobId": "200070019",
+      "positionUrl": "/careers/job/1970393557115217",
+      "discovered_at": "2026-12-10T05:56:45+00:00",
+      "level": "IC2"
     }
   ],
-  "last_updated": "2026-12-09T01:26:02+00:00",
-  "total_jobs": 83
+  "last_updated": "2026-12-10T05:56:45+00:00",
+  "total_jobs": 84
 }

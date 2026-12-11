@@ -2029,8 +2029,31 @@
       "positionUrl": "/careers/job/1970393557115217",
       "discovered_at": "2026-12-10T05:56:45+00:00",
       "level": "IC2"
+    },
+    {
+      "id": 1970393557047398,
+      "displayJobId": "200063883",
+      "name": "Software Engineer II - Perception Red Agent Team",
+      "locations": [
+        "United States, Washington, Redmond"
+      ],
+      "standardizedLocations": [
+        "Redmond, WA, US"
+      ],
+      "postedTs": 1796931152,
+      "solrScore": null,
+      "stars": 0,
+      "department": "Software Engineering",
+      "creationTs": 1793035525,
+      "isHot": 0,
+      "workLocationOption": "onsite",
+      "locationFlexibility": null,
+      "atsJobId": "200063883",
+      "positionUrl": "/careers/job/1970393557047398",
+      "discovered_at": "2026-12-11T07:46:39+00:00",
+      "level": "IC3"
     }
   ],
-  "last_updated": "2026-12-10T05:56:45+00:00",
-  "total_jobs": 84
+  "last_updated": "2026-12-11T07:46:39+00:00",
+  "total_jobs": 85
 }

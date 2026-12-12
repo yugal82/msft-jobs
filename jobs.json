@@ -2052,8 +2052,58 @@
       "positionUrl": "/careers/job/1970393557047398",
       "discovered_at": "2026-12-11T07:46:39+00:00",
       "level": "IC3"
+    },
+    {
+      "id": 1970393557098591,
+      "displayJobId": "200068915",
+      "name": "Software Engineer - CTJ - TS/SCI",
+      "locations": [
+        "United States, Virginia, Reston",
+        "United States, Washington, Redmond",
+        "United States, Maryland, Annapolis Junction"
+      ],
+      "standardizedLocations": [
+        "Reston, VA, US",
+        "Redmond, WA, US",
+        "MD,US"
+      ],
+      "postedTs": 1797017965,
+      "solrScore": null,
+      "stars": 0,
+      "department": "Software Engineering",
+      "creationTs": 1795650419,
+      "isHot": 0,
+      "workLocationOption": "onsite",
+      "locationFlexibility": null,
+      "atsJobId": "200068915",
+      "positionUrl": "/careers/job/1970393557098591",
+      "discovered_at": "2026-12-12T07:49:05+00:00",
+      "level": "IC2"
+    },
+    {
+      "id": 1970393557114914,
+      "displayJobId": "200070000",
+      "name": "Software Engineering, CoreAI",
+      "locations": [
+        "United States, Washington, Redmond"
+      ],
+      "standardizedLocations": [
+        "Redmond, WA, US"
+      ],
+      "postedTs": 1796630400,
+      "solrScore": null,
+      "stars": 0,
+      "department": "Software Engineering",
+      "creationTs": 1796405909,
+      "isHot": 0,
+      "workLocationOption": "onsite",
+      "locationFlexibility": null,
+      "atsJobId": "200070000",
+      "positionUrl": "/careers/job/1970393557114914",
+      "discovered_at": "2026-12-12T07:49:05+00:00",
+      "level": "IC2"
     }
   ],
-  "last_updated": "2026-12-11T07:46:39+00:00",
-  "total_jobs": 85
+  "last_updated": "2026-12-12T07:49:07+00:00",
+  "total_jobs": 87
 }

@@ -2102,8 +2102,31 @@
       "positionUrl": "/careers/job/1970393557114914",
       "discovered_at": "2026-12-12T07:49:05+00:00",
       "level": "IC2"
+    },
+    {
+      "id": 1970393557136543,
+      "displayJobId": "200070968",
+      "name": "Software Engineer - Red Team",
+      "locations": [
+        "United States, Washington, Redmond"
+      ],
+      "standardizedLocations": [
+        "Redmond, WA, US"
+      ],
+      "postedTs": 1797182179,
+      "solrScore": null,
+      "stars": 0,
+      "department": "Software Engineering",
+      "creationTs": 1797026757,
+      "isHot": 0,
+      "workLocationOption": "onsite",
+      "locationFlexibility": null,
+      "atsJobId": "200070968",
+      "positionUrl": "/careers/job/1970393557136543",
+      "discovered_at": "2026-12-15T19:28:30+00:00",
+      "level": "IC2"
     }
   ],
-  "last_updated": "2026-12-12T07:49:07+00:00",
-  "total_jobs": 87
+  "last_updated": "2026-12-15T19:28:30+00:00",
+  "total_jobs": 88
 }
